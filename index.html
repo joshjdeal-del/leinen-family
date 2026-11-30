@@ -59,7 +59,7 @@ textarea{min-height:130px;resize:vertical;line-height:1.5}
 .fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));box-shadow:0 10px 24px -8px rgba(0,0,0,.45);display:none;z-index:5}
 @media(max-width:600px){.fab{display:inline-flex}.top .add{display:none}}
 .ov{position:fixed;inset:0;background:rgba(20,10,5,.55);display:flex;justify-content:center;align-items:flex-start;overflow-y:auto;-webkit-overflow-scrolling:touch;z-index:10;padding:4vh 16px}
-.sheet{background:var(--bg);width:100%;max-width:780px;border-radius:20px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);overflow:hidden}
+.sheet{background:var(--bg);width:100%;max-width:780px;border-radius:20px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);overflow:hidden;overflow:clip}
 @media(max-width:600px){.ov{padding:0}.sheet{border-radius:0;min-height:100%}}
 .sh-top{position:sticky;top:0;display:flex;gap:8px;align-items:center;justify-content:space-between;padding:calc(env(safe-area-inset-top) + 10px) 12px 10px;background:var(--bg);border-bottom:1px solid var(--line);z-index:1;flex-wrap:wrap}
 .sh-top div{display:flex;gap:8px;flex-wrap:wrap}
